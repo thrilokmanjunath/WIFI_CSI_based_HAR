@@ -228,3 +228,4 @@ cython_debug/
 *.pyc
 *.DS_STORE
 dataset/
+saved_models/

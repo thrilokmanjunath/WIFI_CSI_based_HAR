@@ -127,6 +127,8 @@ def train():
         if val_acc > best_acc:
             trials = 0
             best_acc = val_acc
+            import os
+            os.makedirs('saved_models', exist_ok=True)
             torch.save(model.state_dict(), 'saved_models/simple_lstm_best.pth')
             logging.info(f'Epoch {epoch} best model saved with accuracy: {best_acc:2.2%}')
         else:

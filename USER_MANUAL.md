@@ -96,4 +96,5 @@ python tests/test_imports.py
 - **Missing Dataset Errors:** Ensure the folders (`bedroom_lviv`, `parents_home`, etc.) exist inside `dataset/`. The script expects CSV files inside numerically named subfolders.
 
 ---
-**Maintained by:** [thrilokmanjunath](https://github.com/thrilokmanjunath)
+**Original project:** [Retsediv/WIFI_CSI_based_HAR](https://github.com/Retsediv/WIFI_CSI_based_HAR) by Andrii Zhuravchak  
+**This copy and manual maintained by:** [thrilokmanjunath](https://github.com/thrilokmanjunath)

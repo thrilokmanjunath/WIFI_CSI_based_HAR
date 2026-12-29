@@ -6,4 +6,5 @@ PyQt6>=6.5.0
 pyqtgraph>=0.13.0
 altair>=5.0.0
 matplotlib>=3.7.0
-tqdm>=4.66.0PyWavelets>=1.4.0
+tqdm>=4.66.0
+PyWavelets>=1.4.0

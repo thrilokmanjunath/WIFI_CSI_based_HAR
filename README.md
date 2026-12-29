@@ -1,5 +1,9 @@
 # Human Activity Recognition based on Wi-Fi CSI Data - A Deep Neural Network Approach
 
+> **This is a copy of [Retsediv/WIFI_CSI_based_HAR](https://github.com/Retsediv/WIFI_CSI_based_HAR) by Andrii Zhuravchak, kept for study.**
+> The research, dataset, models and nearly all of the code are the original authors' work.
+> See [Changes in this copy](#changes-in-this-copy) for what is different here.
+
 This is a repository with source code for the [paper "Human Activity Recognition based on Wi-Fi CSI Data - A Deep Neural Network Approach"](https://www.sciencedirect.com/science/article/pii/S1877050921024509) 
 and respective [thesis](https://s3.eu-central-1.amazonaws.com/ucu.edu.ua/wp-content/uploads/sites/8/2021/07/Zhuravchak-Andrii_188586_assignsubmission_file_Bachelor_Thesis_Human_Activity_Recognition_based_on_WiFi_CSI_data.pdf)
 (it contains more details that are not covered in the paper).
@@ -35,7 +39,23 @@ The dataset can be downloaded by the following [link](https://doi.org/10.6084/m9
 
 ## Authors
 
-* **[thrilokmanjunath](https://github.com/thrilokmanjunath)** - thrilokmanjunath@gmail.com
+* **[Andrii (Andrew) Zhuravchak](https://github.com/Retsediv)** - original author, former student at Ukrainian Catholic University (UCU)
+* **Oleh Kapshii** - supervisor
+
+This copy is maintained by [Thrilok Manjunath](https://github.com/thrilokmanjunath), who is not an author of the original work.
+
+## Changes in this copy
+
+* Dataset folder can be set with the `DATASET_FOLDER` environment variable.
+* Training creates the `saved_models` folder if it does not exist.
+* Dependency versions updated in `requirements.txt`.
+* Added `USER_MANUAL.md`, an import test and a script that creates a mock dataset in `tests/`.
+
+## Citation
+
+If you use this work, please cite the original paper:
+
+> A. Zhuravchak, O. Kapshii, E. Pournaras, "Human Activity Recognition based on Wi-Fi CSI Data - A Deep Neural Network Approach", *Procedia Computer Science*, vol. 198, pp. 59-66, 2022. https://doi.org/10.1016/j.procs.2021.12.211
 
 ## License
 
@@ -46,6 +66,7 @@ This project is licensed under the GNU License - see the [LICENSE.md](LICENSE.md
 * This repository is a fork from
   the [Atheros-CSI-Tool-UserSpace-APP](https://github.com/NovelSense/Atheros-CSI-Tool-UserSpace-APP)
   which is based on [Atheros-CSI-Tool](https://github.com/xieyaxiongfly/Atheros-CSI-Tool).
+* Cypress Semiconductor company, ASR Ukraine team and especially Oleh Kapshii for support and help
 * [RF-pose](http://rfpose.csail.mit.edu/) for inspiration for doing this work
 
 ## Contributing
